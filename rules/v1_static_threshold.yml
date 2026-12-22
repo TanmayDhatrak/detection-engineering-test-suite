@@ -1,0 +1,16 @@
+id: signin-v1
+title: Many failures, then a success
+description: >
+  The textbook starting point. Five wrong passwords on one account within ten minutes,
+  followed by a successful sign-in.
+severity: medium
+alert_at: 1
+windows: {user_minutes: 10}
+signals:
+  - id: failures_then_success
+    weight: 1
+    mitre: T1110.001
+    when:
+      user_failures: {gte: 5}
+      is_success: {eq: 1}
+    why: A burst of wrong passwords that ends in a success may be a guessed password.

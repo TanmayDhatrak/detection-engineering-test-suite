@@ -1,0 +1,2360 @@
+{
+ "trials": {
+  "tune": 300,
+  "final": 500,
+  "limits": 100
+ },
+ "budget": 0.05,
+ "settings": {
+  "spray_users": 3,
+  "spray_ratio": 0.5,
+  "guesses": 10,
+  "mfa_prompts": 4,
+  "attack_weight": 2,
+  "alert_at": 4
+ },
+ "rules": {
+  "v1": {
+   "title": "Many failures, then a success",
+   "missed": {
+    "hits": 1338,
+    "total": 1500,
+    "rate": 0.892,
+    "low": 0.8753,
+    "high": 0.9067
+   },
+   "false_alarms": {
+    "hits": 208,
+    "total": 1500,
+    "rate": 0.1387,
+    "low": 0.1221,
+    "high": 0.1571
+   },
+   "scenarios": {
+    "password_spray": {
+     "hits": 500,
+     "total": 500,
+     "rate": 1.0,
+     "low": 0.9924,
+     "high": 1.0
+    },
+    "office_rush": {
+     "hits": 139,
+     "total": 500,
+     "rate": 0.278,
+     "low": 0.2405,
+     "high": 0.3188
+    },
+    "password_guessing": {
+     "hits": 338,
+     "total": 500,
+     "rate": 0.676,
+     "low": 0.6338,
+     "high": 0.7155
+    },
+    "forgotten_password": {
+     "hits": 69,
+     "total": 500,
+     "rate": 0.138,
+     "low": 0.1105,
+     "high": 0.171
+    },
+    "mfa_fatigue": {
+     "hits": 500,
+     "total": 500,
+     "rate": 1.0,
+     "low": 0.9924,
+     "high": 1.0
+    },
+    "business_traveller": {
+     "hits": 0,
+     "total": 500,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.0076
+    }
+   },
+   "minutes_to_detect": 9.6,
+   "caught_before_success": {
+    "hits": 0,
+    "total": 852,
+    "rate": 0.0,
+    "low": 0.0,
+    "high": 0.0045
+   }
+  },
+  "v2": {
+   "title": "Any suspicious sign-in pattern",
+   "missed": {
+    "hits": 10,
+    "total": 1500,
+    "rate": 0.0067,
+    "low": 0.0036,
+    "high": 0.0122
+   },
+   "false_alarms": {
+    "hits": 1498,
+    "total": 1500,
+    "rate": 0.9987,
+    "low": 0.9952,
+    "high": 0.9996
+   },
+   "scenarios": {
+    "password_spray": {
+     "hits": 9,
+     "total": 500,
+     "rate": 0.018,
+     "low": 0.0095,
+     "high": 0.0339
+    },
+    "office_rush": {
+     "hits": 500,
+     "total": 500,
+     "rate": 1.0,
+     "low": 0.9924,
+     "high": 1.0
+    },
+    "password_guessing": {
+     "hits": 1,
+     "total": 500,
+     "rate": 0.002,
+     "low": 0.0004,
+     "high": 0.0112
+    },
+    "forgotten_password": {
+     "hits": 500,
+     "total": 500,
+     "rate": 1.0,
+     "low": 0.9924,
+     "high": 1.0
+    },
+    "mfa_fatigue": {
+     "hits": 0,
+     "total": 500,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.0076
+    },
+    "business_traveller": {
+     "hits": 498,
+     "total": 500,
+     "rate": 0.996,
+     "low": 0.9855,
+     "high": 0.9989
+    }
+   },
+   "minutes_to_detect": 0.7,
+   "caught_before_success": {
+    "hits": 843,
+    "total": 852,
+    "rate": 0.9894,
+    "low": 0.98,
+    "high": 0.9944
+   }
+  },
+  "v3": {
+   "title": "Credential attack from an unfamiliar context",
+   "missed": {
+    "hits": 130,
+    "total": 1500,
+    "rate": 0.0867,
+    "low": 0.0735,
+    "high": 0.102
+   },
+   "false_alarms": {
+    "hits": 71,
+    "total": 1500,
+    "rate": 0.0473,
+    "low": 0.0377,
+    "high": 0.0593
+   },
+   "scenarios": {
+    "password_spray": {
+     "hits": 39,
+     "total": 500,
+     "rate": 0.078,
+     "low": 0.0576,
+     "high": 0.1049
+    },
+    "office_rush": {
+     "hits": 0,
+     "total": 500,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.0076
+    },
+    "password_guessing": {
+     "hits": 51,
+     "total": 500,
+     "rate": 0.102,
+     "low": 0.0784,
+     "high": 0.1316
+    },
+    "forgotten_password": {
+     "hits": 23,
+     "total": 500,
+     "rate": 0.046,
+     "low": 0.0308,
+     "high": 0.0681
+    },
+    "mfa_fatigue": {
+     "hits": 40,
+     "total": 500,
+     "rate": 0.08,
+     "low": 0.0593,
+     "high": 0.1071
+    },
+    "business_traveller": {
+     "hits": 48,
+     "total": 500,
+     "rate": 0.096,
+     "low": 0.0732,
+     "high": 0.125
+    }
+   },
+   "minutes_to_detect": 7.9,
+   "caught_before_success": {
+    "hits": 758,
+    "total": 852,
+    "rate": 0.8897,
+    "low": 0.8669,
+    "high": 0.909
+   }
+  }
+ },
+ "frontier": [
+  {
+   "budget": 0.005,
+   "context_settings": {
+    "spray_users": 3,
+    "spray_ratio": 0.5,
+    "guesses": 12,
+    "mfa_prompts": 5,
+    "attack_weight": 3,
+    "alert_at": 5
+   },
+   "counts_settings": {
+    "spray_users": 3,
+    "spray_ratio": 0.9,
+    "guesses": 16,
+    "mfa_prompts": 5,
+    "attack_weight": 2,
+    "alert_at": 1
+   },
+   "context": {
+    "missed": {
+     "hits": 288,
+     "total": 1500,
+     "rate": 0.192,
+     "low": 0.1729,
+     "high": 0.2127
+    },
+    "false_alarms": {
+     "hits": 10,
+     "total": 1500,
+     "rate": 0.0067,
+     "low": 0.0036,
+     "high": 0.0122
+    },
+    "scenarios": {
+     "password_spray": {
+      "hits": 48,
+      "total": 500,
+      "rate": 0.096,
+      "low": 0.0732,
+      "high": 0.125
+     },
+     "office_rush": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     },
+     "password_guessing": {
+      "hits": 115,
+      "total": 500,
+      "rate": 0.23,
+      "low": 0.1953,
+      "high": 0.2689
+     },
+     "forgotten_password": {
+      "hits": 10,
+      "total": 500,
+      "rate": 0.02,
+      "low": 0.0109,
+      "high": 0.0364
+     },
+     "mfa_fatigue": {
+      "hits": 125,
+      "total": 500,
+      "rate": 0.25,
+      "low": 0.214,
+      "high": 0.2898
+     },
+     "business_traveller": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     }
+    },
+    "minutes_to_detect": 13.1,
+    "caught_before_success": {
+     "hits": 681,
+     "total": 852,
+     "rate": 0.7993,
+     "low": 0.7711,
+     "high": 0.8248
+    }
+   },
+   "counts": {
+    "missed": {
+     "hits": 391,
+     "total": 1500,
+     "rate": 0.2607,
+     "low": 0.2391,
+     "high": 0.2835
+    },
+    "false_alarms": {
+     "hits": 2,
+     "total": 1500,
+     "rate": 0.0013,
+     "low": 0.0004,
+     "high": 0.0048
+    },
+    "scenarios": {
+     "password_spray": {
+      "hits": 48,
+      "total": 500,
+      "rate": 0.096,
+      "low": 0.0732,
+      "high": 0.125
+     },
+     "office_rush": {
+      "hits": 2,
+      "total": 500,
+      "rate": 0.004,
+      "low": 0.0011,
+      "high": 0.0145
+     },
+     "password_guessing": {
+      "hits": 218,
+      "total": 500,
+      "rate": 0.436,
+      "low": 0.3932,
+      "high": 0.4798
+     },
+     "forgotten_password": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     },
+     "mfa_fatigue": {
+      "hits": 125,
+      "total": 500,
+      "rate": 0.25,
+      "low": 0.214,
+      "high": 0.2898
+     },
+     "business_traveller": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     }
+    },
+    "minutes_to_detect": 13.1,
+    "caught_before_success": {
+     "hits": 613,
+     "total": 852,
+     "rate": 0.7195,
+     "low": 0.6884,
+     "high": 0.7486
+    }
+   }
+  },
+  {
+   "budget": 0.01,
+   "context_settings": {
+    "spray_users": 3,
+    "spray_ratio": 0.5,
+    "guesses": 10,
+    "mfa_prompts": 5,
+    "attack_weight": 3,
+    "alert_at": 5
+   },
+   "counts_settings": {
+    "spray_users": 3,
+    "spray_ratio": 0.9,
+    "guesses": 16,
+    "mfa_prompts": 5,
+    "attack_weight": 2,
+    "alert_at": 1
+   },
+   "context": {
+    "missed": {
+     "hits": 246,
+     "total": 1500,
+     "rate": 0.164,
+     "low": 0.1461,
+     "high": 0.1836
+    },
+    "false_alarms": {
+     "hits": 23,
+     "total": 1500,
+     "rate": 0.0153,
+     "low": 0.0102,
+     "high": 0.0229
+    },
+    "scenarios": {
+     "password_spray": {
+      "hits": 48,
+      "total": 500,
+      "rate": 0.096,
+      "low": 0.0732,
+      "high": 0.125
+     },
+     "office_rush": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     },
+     "password_guessing": {
+      "hits": 73,
+      "total": 500,
+      "rate": 0.146,
+      "low": 0.1177,
+      "high": 0.1796
+     },
+     "forgotten_password": {
+      "hits": 23,
+      "total": 500,
+      "rate": 0.046,
+      "low": 0.0308,
+      "high": 0.0681
+     },
+     "mfa_fatigue": {
+      "hits": 125,
+      "total": 500,
+      "rate": 0.25,
+      "low": 0.214,
+      "high": 0.2898
+     },
+     "business_traveller": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     }
+    },
+    "minutes_to_detect": 13.4,
+    "caught_before_success": {
+     "hits": 704,
+     "total": 852,
+     "rate": 0.8263,
+     "low": 0.7994,
+     "high": 0.8503
+    }
+   },
+   "counts": {
+    "missed": {
+     "hits": 391,
+     "total": 1500,
+     "rate": 0.2607,
+     "low": 0.2391,
+     "high": 0.2835
+    },
+    "false_alarms": {
+     "hits": 2,
+     "total": 1500,
+     "rate": 0.0013,
+     "low": 0.0004,
+     "high": 0.0048
+    },
+    "scenarios": {
+     "password_spray": {
+      "hits": 48,
+      "total": 500,
+      "rate": 0.096,
+      "low": 0.0732,
+      "high": 0.125
+     },
+     "office_rush": {
+      "hits": 2,
+      "total": 500,
+      "rate": 0.004,
+      "low": 0.0011,
+      "high": 0.0145
+     },
+     "password_guessing": {
+      "hits": 218,
+      "total": 500,
+      "rate": 0.436,
+      "low": 0.3932,
+      "high": 0.4798
+     },
+     "forgotten_password": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     },
+     "mfa_fatigue": {
+      "hits": 125,
+      "total": 500,
+      "rate": 0.25,
+      "low": 0.214,
+      "high": 0.2898
+     },
+     "business_traveller": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     }
+    },
+    "minutes_to_detect": 13.1,
+    "caught_before_success": {
+     "hits": 613,
+     "total": 852,
+     "rate": 0.7195,
+     "low": 0.6884,
+     "high": 0.7486
+    }
+   }
+  },
+  {
+   "budget": 0.02,
+   "context_settings": {
+    "spray_users": 3,
+    "spray_ratio": 0.5,
+    "guesses": 8,
+    "mfa_prompts": 5,
+    "attack_weight": 3,
+    "alert_at": 5
+   },
+   "counts_settings": {
+    "spray_users": 3,
+    "spray_ratio": 0.9,
+    "guesses": 16,
+    "mfa_prompts": 5,
+    "attack_weight": 2,
+    "alert_at": 1
+   },
+   "context": {
+    "missed": {
+     "hits": 222,
+     "total": 1500,
+     "rate": 0.148,
+     "low": 0.1309,
+     "high": 0.1669
+    },
+    "false_alarms": {
+     "hits": 39,
+     "total": 1500,
+     "rate": 0.026,
+     "low": 0.0191,
+     "high": 0.0353
+    },
+    "scenarios": {
+     "password_spray": {
+      "hits": 48,
+      "total": 500,
+      "rate": 0.096,
+      "low": 0.0732,
+      "high": 0.125
+     },
+     "office_rush": {
+      "hits": 4,
+      "total": 500,
+      "rate": 0.008,
+      "low": 0.0031,
+      "high": 0.0204
+     },
+     "password_guessing": {
+      "hits": 49,
+      "total": 500,
+      "rate": 0.098,
+      "low": 0.0749,
+      "high": 0.1272
+     },
+     "forgotten_password": {
+      "hits": 35,
+      "total": 500,
+      "rate": 0.07,
+      "low": 0.0508,
+      "high": 0.0958
+     },
+     "mfa_fatigue": {
+      "hits": 125,
+      "total": 500,
+      "rate": 0.25,
+      "low": 0.214,
+      "high": 0.2898
+     },
+     "business_traveller": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     }
+    },
+    "minutes_to_detect": 13.5,
+    "caught_before_success": {
+     "hits": 722,
+     "total": 852,
+     "rate": 0.8474,
+     "low": 0.8217,
+     "high": 0.87
+    }
+   },
+   "counts": {
+    "missed": {
+     "hits": 391,
+     "total": 1500,
+     "rate": 0.2607,
+     "low": 0.2391,
+     "high": 0.2835
+    },
+    "false_alarms": {
+     "hits": 2,
+     "total": 1500,
+     "rate": 0.0013,
+     "low": 0.0004,
+     "high": 0.0048
+    },
+    "scenarios": {
+     "password_spray": {
+      "hits": 48,
+      "total": 500,
+      "rate": 0.096,
+      "low": 0.0732,
+      "high": 0.125
+     },
+     "office_rush": {
+      "hits": 2,
+      "total": 500,
+      "rate": 0.004,
+      "low": 0.0011,
+      "high": 0.0145
+     },
+     "password_guessing": {
+      "hits": 218,
+      "total": 500,
+      "rate": 0.436,
+      "low": 0.3932,
+      "high": 0.4798
+     },
+     "forgotten_password": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     },
+     "mfa_fatigue": {
+      "hits": 125,
+      "total": 500,
+      "rate": 0.25,
+      "low": 0.214,
+      "high": 0.2898
+     },
+     "business_traveller": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     }
+    },
+    "minutes_to_detect": 13.1,
+    "caught_before_success": {
+     "hits": 613,
+     "total": 852,
+     "rate": 0.7195,
+     "low": 0.6884,
+     "high": 0.7486
+    }
+   }
+  },
+  {
+   "budget": 0.03,
+   "context_settings": {
+    "spray_users": 3,
+    "spray_ratio": 0.5,
+    "guesses": 8,
+    "mfa_prompts": 4,
+    "attack_weight": 3,
+    "alert_at": 5
+   },
+   "counts_settings": {
+    "spray_users": 3,
+    "spray_ratio": 0.9,
+    "guesses": 12,
+    "mfa_prompts": 5,
+    "attack_weight": 2,
+    "alert_at": 1
+   },
+   "context": {
+    "missed": {
+     "hits": 176,
+     "total": 1500,
+     "rate": 0.1173,
+     "low": 0.102,
+     "high": 0.1346
+    },
+    "false_alarms": {
+     "hits": 54,
+     "total": 1500,
+     "rate": 0.036,
+     "low": 0.0277,
+     "high": 0.0467
+    },
+    "scenarios": {
+     "password_spray": {
+      "hits": 48,
+      "total": 500,
+      "rate": 0.096,
+      "low": 0.0732,
+      "high": 0.125
+     },
+     "office_rush": {
+      "hits": 4,
+      "total": 500,
+      "rate": 0.008,
+      "low": 0.0031,
+      "high": 0.0204
+     },
+     "password_guessing": {
+      "hits": 49,
+      "total": 500,
+      "rate": 0.098,
+      "low": 0.0749,
+      "high": 0.1272
+     },
+     "forgotten_password": {
+      "hits": 35,
+      "total": 500,
+      "rate": 0.07,
+      "low": 0.0508,
+      "high": 0.0958
+     },
+     "mfa_fatigue": {
+      "hits": 79,
+      "total": 500,
+      "rate": 0.158,
+      "low": 0.1287,
+      "high": 0.1926
+     },
+     "business_traveller": {
+      "hits": 15,
+      "total": 500,
+      "rate": 0.03,
+      "low": 0.0183,
+      "high": 0.0489
+     }
+    },
+    "minutes_to_detect": 10.8,
+    "caught_before_success": {
+     "hits": 746,
+     "total": 852,
+     "rate": 0.8756,
+     "low": 0.8517,
+     "high": 0.8961
+    }
+   },
+   "counts": {
+    "missed": {
+     "hits": 288,
+     "total": 1500,
+     "rate": 0.192,
+     "low": 0.1729,
+     "high": 0.2127
+    },
+    "false_alarms": {
+     "hits": 63,
+     "total": 1500,
+     "rate": 0.042,
+     "low": 0.033,
+     "high": 0.0534
+    },
+    "scenarios": {
+     "password_spray": {
+      "hits": 48,
+      "total": 500,
+      "rate": 0.096,
+      "low": 0.0732,
+      "high": 0.125
+     },
+     "office_rush": {
+      "hits": 3,
+      "total": 500,
+      "rate": 0.006,
+      "low": 0.002,
+      "high": 0.0175
+     },
+     "password_guessing": {
+      "hits": 115,
+      "total": 500,
+      "rate": 0.23,
+      "low": 0.1953,
+      "high": 0.2689
+     },
+     "forgotten_password": {
+      "hits": 60,
+      "total": 500,
+      "rate": 0.12,
+      "low": 0.0944,
+      "high": 0.1514
+     },
+     "mfa_fatigue": {
+      "hits": 125,
+      "total": 500,
+      "rate": 0.25,
+      "low": 0.214,
+      "high": 0.2898
+     },
+     "business_traveller": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     }
+    },
+    "minutes_to_detect": 13.1,
+    "caught_before_success": {
+     "hits": 681,
+     "total": 852,
+     "rate": 0.7993,
+     "low": 0.7711,
+     "high": 0.8248
+    }
+   }
+  },
+  {
+   "budget": 0.05,
+   "context_settings": {
+    "spray_users": 3,
+    "spray_ratio": 0.5,
+    "guesses": 10,
+    "mfa_prompts": 4,
+    "attack_weight": 2,
+    "alert_at": 4
+   },
+   "counts_settings": {
+    "spray_users": 3,
+    "spray_ratio": 0.9,
+    "guesses": 12,
+    "mfa_prompts": 5,
+    "attack_weight": 2,
+    "alert_at": 1
+   },
+   "context": {
+    "missed": {
+     "hits": 130,
+     "total": 1500,
+     "rate": 0.0867,
+     "low": 0.0735,
+     "high": 0.102
+    },
+    "false_alarms": {
+     "hits": 71,
+     "total": 1500,
+     "rate": 0.0473,
+     "low": 0.0377,
+     "high": 0.0593
+    },
+    "scenarios": {
+     "password_spray": {
+      "hits": 39,
+      "total": 500,
+      "rate": 0.078,
+      "low": 0.0576,
+      "high": 0.1049
+     },
+     "office_rush": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     },
+     "password_guessing": {
+      "hits": 51,
+      "total": 500,
+      "rate": 0.102,
+      "low": 0.0784,
+      "high": 0.1316
+     },
+     "forgotten_password": {
+      "hits": 23,
+      "total": 500,
+      "rate": 0.046,
+      "low": 0.0308,
+      "high": 0.0681
+     },
+     "mfa_fatigue": {
+      "hits": 40,
+      "total": 500,
+      "rate": 0.08,
+      "low": 0.0593,
+      "high": 0.1071
+     },
+     "business_traveller": {
+      "hits": 48,
+      "total": 500,
+      "rate": 0.096,
+      "low": 0.0732,
+      "high": 0.125
+     }
+    },
+    "minutes_to_detect": 7.9,
+    "caught_before_success": {
+     "hits": 758,
+     "total": 852,
+     "rate": 0.8897,
+     "low": 0.8669,
+     "high": 0.909
+    }
+   },
+   "counts": {
+    "missed": {
+     "hits": 288,
+     "total": 1500,
+     "rate": 0.192,
+     "low": 0.1729,
+     "high": 0.2127
+    },
+    "false_alarms": {
+     "hits": 63,
+     "total": 1500,
+     "rate": 0.042,
+     "low": 0.033,
+     "high": 0.0534
+    },
+    "scenarios": {
+     "password_spray": {
+      "hits": 48,
+      "total": 500,
+      "rate": 0.096,
+      "low": 0.0732,
+      "high": 0.125
+     },
+     "office_rush": {
+      "hits": 3,
+      "total": 500,
+      "rate": 0.006,
+      "low": 0.002,
+      "high": 0.0175
+     },
+     "password_guessing": {
+      "hits": 115,
+      "total": 500,
+      "rate": 0.23,
+      "low": 0.1953,
+      "high": 0.2689
+     },
+     "forgotten_password": {
+      "hits": 60,
+      "total": 500,
+      "rate": 0.12,
+      "low": 0.0944,
+      "high": 0.1514
+     },
+     "mfa_fatigue": {
+      "hits": 125,
+      "total": 500,
+      "rate": 0.25,
+      "low": 0.214,
+      "high": 0.2898
+     },
+     "business_traveller": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     }
+    },
+    "minutes_to_detect": 13.1,
+    "caught_before_success": {
+     "hits": 681,
+     "total": 852,
+     "rate": 0.7993,
+     "low": 0.7711,
+     "high": 0.8248
+    }
+   }
+  },
+  {
+   "budget": 0.075,
+   "context_settings": {
+    "spray_users": 3,
+    "spray_ratio": 0.9,
+    "guesses": 6,
+    "mfa_prompts": 2,
+    "attack_weight": 3,
+    "alert_at": 5
+   },
+   "counts_settings": {
+    "spray_users": 3,
+    "spray_ratio": 0.9,
+    "guesses": 12,
+    "mfa_prompts": 5,
+    "attack_weight": 2,
+    "alert_at": 1
+   },
+   "context": {
+    "missed": {
+     "hits": 78,
+     "total": 1500,
+     "rate": 0.052,
+     "low": 0.0419,
+     "high": 0.0644
+    },
+    "false_alarms": {
+     "hits": 112,
+     "total": 1500,
+     "rate": 0.0747,
+     "low": 0.0624,
+     "high": 0.0891
+    },
+    "scenarios": {
+     "password_spray": {
+      "hits": 48,
+      "total": 500,
+      "rate": 0.096,
+      "low": 0.0732,
+      "high": 0.125
+     },
+     "office_rush": {
+      "hits": 3,
+      "total": 500,
+      "rate": 0.006,
+      "low": 0.002,
+      "high": 0.0175
+     },
+     "password_guessing": {
+      "hits": 30,
+      "total": 500,
+      "rate": 0.06,
+      "low": 0.0423,
+      "high": 0.0844
+     },
+     "forgotten_password": {
+      "hits": 51,
+      "total": 500,
+      "rate": 0.102,
+      "low": 0.0784,
+      "high": 0.1316
+     },
+     "mfa_fatigue": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     },
+     "business_traveller": {
+      "hits": 58,
+      "total": 500,
+      "rate": 0.116,
+      "low": 0.0908,
+      "high": 0.147
+     }
+    },
+    "minutes_to_detect": 5.2,
+    "caught_before_success": {
+     "hits": 811,
+     "total": 852,
+     "rate": 0.9519,
+     "low": 0.9354,
+     "high": 0.9643
+    }
+   },
+   "counts": {
+    "missed": {
+     "hits": 288,
+     "total": 1500,
+     "rate": 0.192,
+     "low": 0.1729,
+     "high": 0.2127
+    },
+    "false_alarms": {
+     "hits": 63,
+     "total": 1500,
+     "rate": 0.042,
+     "low": 0.033,
+     "high": 0.0534
+    },
+    "scenarios": {
+     "password_spray": {
+      "hits": 48,
+      "total": 500,
+      "rate": 0.096,
+      "low": 0.0732,
+      "high": 0.125
+     },
+     "office_rush": {
+      "hits": 3,
+      "total": 500,
+      "rate": 0.006,
+      "low": 0.002,
+      "high": 0.0175
+     },
+     "password_guessing": {
+      "hits": 115,
+      "total": 500,
+      "rate": 0.23,
+      "low": 0.1953,
+      "high": 0.2689
+     },
+     "forgotten_password": {
+      "hits": 60,
+      "total": 500,
+      "rate": 0.12,
+      "low": 0.0944,
+      "high": 0.1514
+     },
+     "mfa_fatigue": {
+      "hits": 125,
+      "total": 500,
+      "rate": 0.25,
+      "low": 0.214,
+      "high": 0.2898
+     },
+     "business_traveller": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     }
+    },
+    "minutes_to_detect": 13.1,
+    "caught_before_success": {
+     "hits": 681,
+     "total": 852,
+     "rate": 0.7993,
+     "low": 0.7711,
+     "high": 0.8248
+    }
+   }
+  },
+  {
+   "budget": 0.1,
+   "context_settings": {
+    "spray_users": 3,
+    "spray_ratio": 0.9,
+    "guesses": 4,
+    "mfa_prompts": 2,
+    "attack_weight": 2,
+    "alert_at": 4
+   },
+   "counts_settings": {
+    "spray_users": 3,
+    "spray_ratio": 0.9,
+    "guesses": 12,
+    "mfa_prompts": 4,
+    "attack_weight": 2,
+    "alert_at": 1
+   },
+   "context": {
+    "missed": {
+     "hits": 39,
+     "total": 1500,
+     "rate": 0.026,
+     "low": 0.0191,
+     "high": 0.0353
+    },
+    "false_alarms": {
+     "hits": 145,
+     "total": 1500,
+     "rate": 0.0967,
+     "low": 0.0827,
+     "high": 0.1127
+    },
+    "scenarios": {
+     "password_spray": {
+      "hits": 39,
+      "total": 500,
+      "rate": 0.078,
+      "low": 0.0576,
+      "high": 0.1049
+     },
+     "office_rush": {
+      "hits": 14,
+      "total": 500,
+      "rate": 0.028,
+      "low": 0.0168,
+      "high": 0.0464
+     },
+     "password_guessing": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     },
+     "forgotten_password": {
+      "hits": 64,
+      "total": 500,
+      "rate": 0.128,
+      "low": 0.1015,
+      "high": 0.1601
+     },
+     "mfa_fatigue": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     },
+     "business_traveller": {
+      "hits": 67,
+      "total": 500,
+      "rate": 0.134,
+      "low": 0.1069,
+      "high": 0.1667
+     }
+    },
+    "minutes_to_detect": 3.9,
+    "caught_before_success": {
+     "hits": 826,
+     "total": 852,
+     "rate": 0.9695,
+     "low": 0.9557,
+     "high": 0.9791
+    }
+   },
+   "counts": {
+    "missed": {
+     "hits": 242,
+     "total": 1500,
+     "rate": 0.1613,
+     "low": 0.1436,
+     "high": 0.1808
+    },
+    "false_alarms": {
+     "hits": 159,
+     "total": 1500,
+     "rate": 0.106,
+     "low": 0.0914,
+     "high": 0.1226
+    },
+    "scenarios": {
+     "password_spray": {
+      "hits": 48,
+      "total": 500,
+      "rate": 0.096,
+      "low": 0.0732,
+      "high": 0.125
+     },
+     "office_rush": {
+      "hits": 3,
+      "total": 500,
+      "rate": 0.006,
+      "low": 0.002,
+      "high": 0.0175
+     },
+     "password_guessing": {
+      "hits": 115,
+      "total": 500,
+      "rate": 0.23,
+      "low": 0.1953,
+      "high": 0.2689
+     },
+     "forgotten_password": {
+      "hits": 60,
+      "total": 500,
+      "rate": 0.12,
+      "low": 0.0944,
+      "high": 0.1514
+     },
+     "mfa_fatigue": {
+      "hits": 79,
+      "total": 500,
+      "rate": 0.158,
+      "low": 0.1287,
+      "high": 0.1926
+     },
+     "business_traveller": {
+      "hits": 96,
+      "total": 500,
+      "rate": 0.192,
+      "low": 0.1599,
+      "high": 0.2288
+     }
+    },
+    "minutes_to_detect": 10.7,
+    "caught_before_success": {
+     "hits": 705,
+     "total": 852,
+     "rate": 0.8275,
+     "low": 0.8006,
+     "high": 0.8514
+    }
+   }
+  },
+  {
+   "budget": 0.15,
+   "context_settings": {
+    "spray_users": 3,
+    "spray_ratio": 0.9,
+    "guesses": 4,
+    "mfa_prompts": 2,
+    "attack_weight": 2,
+    "alert_at": 4
+   },
+   "counts_settings": {
+    "spray_users": 3,
+    "spray_ratio": 0.9,
+    "guesses": 12,
+    "mfa_prompts": 4,
+    "attack_weight": 2,
+    "alert_at": 1
+   },
+   "context": {
+    "missed": {
+     "hits": 39,
+     "total": 1500,
+     "rate": 0.026,
+     "low": 0.0191,
+     "high": 0.0353
+    },
+    "false_alarms": {
+     "hits": 145,
+     "total": 1500,
+     "rate": 0.0967,
+     "low": 0.0827,
+     "high": 0.1127
+    },
+    "scenarios": {
+     "password_spray": {
+      "hits": 39,
+      "total": 500,
+      "rate": 0.078,
+      "low": 0.0576,
+      "high": 0.1049
+     },
+     "office_rush": {
+      "hits": 14,
+      "total": 500,
+      "rate": 0.028,
+      "low": 0.0168,
+      "high": 0.0464
+     },
+     "password_guessing": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     },
+     "forgotten_password": {
+      "hits": 64,
+      "total": 500,
+      "rate": 0.128,
+      "low": 0.1015,
+      "high": 0.1601
+     },
+     "mfa_fatigue": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     },
+     "business_traveller": {
+      "hits": 67,
+      "total": 500,
+      "rate": 0.134,
+      "low": 0.1069,
+      "high": 0.1667
+     }
+    },
+    "minutes_to_detect": 3.9,
+    "caught_before_success": {
+     "hits": 826,
+     "total": 852,
+     "rate": 0.9695,
+     "low": 0.9557,
+     "high": 0.9791
+    }
+   },
+   "counts": {
+    "missed": {
+     "hits": 242,
+     "total": 1500,
+     "rate": 0.1613,
+     "low": 0.1436,
+     "high": 0.1808
+    },
+    "false_alarms": {
+     "hits": 159,
+     "total": 1500,
+     "rate": 0.106,
+     "low": 0.0914,
+     "high": 0.1226
+    },
+    "scenarios": {
+     "password_spray": {
+      "hits": 48,
+      "total": 500,
+      "rate": 0.096,
+      "low": 0.0732,
+      "high": 0.125
+     },
+     "office_rush": {
+      "hits": 3,
+      "total": 500,
+      "rate": 0.006,
+      "low": 0.002,
+      "high": 0.0175
+     },
+     "password_guessing": {
+      "hits": 115,
+      "total": 500,
+      "rate": 0.23,
+      "low": 0.1953,
+      "high": 0.2689
+     },
+     "forgotten_password": {
+      "hits": 60,
+      "total": 500,
+      "rate": 0.12,
+      "low": 0.0944,
+      "high": 0.1514
+     },
+     "mfa_fatigue": {
+      "hits": 79,
+      "total": 500,
+      "rate": 0.158,
+      "low": 0.1287,
+      "high": 0.1926
+     },
+     "business_traveller": {
+      "hits": 96,
+      "total": 500,
+      "rate": 0.192,
+      "low": 0.1599,
+      "high": 0.2288
+     }
+    },
+    "minutes_to_detect": 10.7,
+    "caught_before_success": {
+     "hits": 705,
+     "total": 852,
+     "rate": 0.8275,
+     "low": 0.8006,
+     "high": 0.8514
+    }
+   }
+  },
+  {
+   "budget": 0.2,
+   "context_settings": {
+    "spray_users": 3,
+    "spray_ratio": 0.9,
+    "guesses": 4,
+    "mfa_prompts": 2,
+    "attack_weight": 2,
+    "alert_at": 4
+   },
+   "counts_settings": {
+    "spray_users": 3,
+    "spray_ratio": 0.9,
+    "guesses": 10,
+    "mfa_prompts": 4,
+    "attack_weight": 2,
+    "alert_at": 1
+   },
+   "context": {
+    "missed": {
+     "hits": 39,
+     "total": 1500,
+     "rate": 0.026,
+     "low": 0.0191,
+     "high": 0.0353
+    },
+    "false_alarms": {
+     "hits": 145,
+     "total": 1500,
+     "rate": 0.0967,
+     "low": 0.0827,
+     "high": 0.1127
+    },
+    "scenarios": {
+     "password_spray": {
+      "hits": 39,
+      "total": 500,
+      "rate": 0.078,
+      "low": 0.0576,
+      "high": 0.1049
+     },
+     "office_rush": {
+      "hits": 14,
+      "total": 500,
+      "rate": 0.028,
+      "low": 0.0168,
+      "high": 0.0464
+     },
+     "password_guessing": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     },
+     "forgotten_password": {
+      "hits": 64,
+      "total": 500,
+      "rate": 0.128,
+      "low": 0.1015,
+      "high": 0.1601
+     },
+     "mfa_fatigue": {
+      "hits": 0,
+      "total": 500,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0076
+     },
+     "business_traveller": {
+      "hits": 67,
+      "total": 500,
+      "rate": 0.134,
+      "low": 0.1069,
+      "high": 0.1667
+     }
+    },
+    "minutes_to_detect": 3.9,
+    "caught_before_success": {
+     "hits": 826,
+     "total": 852,
+     "rate": 0.9695,
+     "low": 0.9557,
+     "high": 0.9791
+    }
+   },
+   "counts": {
+    "missed": {
+     "hits": 200,
+     "total": 1500,
+     "rate": 0.1333,
+     "low": 0.1171,
+     "high": 0.1515
+    },
+    "false_alarms": {
+     "hits": 253,
+     "total": 1500,
+     "rate": 0.1687,
+     "low": 0.1506,
+     "high": 0.1885
+    },
+    "scenarios": {
+     "password_spray": {
+      "hits": 48,
+      "total": 500,
+      "rate": 0.096,
+      "low": 0.0732,
+      "high": 0.125
+     },
+     "office_rush": {
+      "hits": 11,
+      "total": 500,
+      "rate": 0.022,
+      "low": 0.0123,
+      "high": 0.039
+     },
+     "password_guessing": {
+      "hits": 73,
+      "total": 500,
+      "rate": 0.146,
+      "low": 0.1177,
+      "high": 0.1796
+     },
+     "forgotten_password": {
+      "hits": 146,
+      "total": 500,
+      "rate": 0.292,
+      "low": 0.2539,
+      "high": 0.3333
+     },
+     "mfa_fatigue": {
+      "hits": 79,
+      "total": 500,
+      "rate": 0.158,
+      "low": 0.1287,
+      "high": 0.1926
+     },
+     "business_traveller": {
+      "hits": 96,
+      "total": 500,
+      "rate": 0.192,
+      "low": 0.1599,
+      "high": 0.2288
+     }
+    },
+    "minutes_to_detect": 10.7,
+    "caught_before_success": {
+     "hits": 728,
+     "total": 852,
+     "rate": 0.8545,
+     "low": 0.8292,
+     "high": 0.8765
+    }
+   }
+  }
+ ],
+ "ablation": {
+  "password_spray": {
+   "missed": {
+    "hits": 488,
+    "total": 1500,
+    "rate": 0.3253,
+    "low": 0.3021,
+    "high": 0.3495
+   },
+   "false_alarms": {
+    "hits": 71,
+    "total": 1500,
+    "rate": 0.0473,
+    "low": 0.0377,
+    "high": 0.0593
+   },
+   "scenarios": {
+    "password_spray": {
+     "hits": 397,
+     "total": 500,
+     "rate": 0.794,
+     "low": 0.7564,
+     "high": 0.8271
+    },
+    "office_rush": {
+     "hits": 0,
+     "total": 500,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.0076
+    },
+    "password_guessing": {
+     "hits": 51,
+     "total": 500,
+     "rate": 0.102,
+     "low": 0.0784,
+     "high": 0.1316
+    },
+    "forgotten_password": {
+     "hits": 23,
+     "total": 500,
+     "rate": 0.046,
+     "low": 0.0308,
+     "high": 0.0681
+    },
+    "mfa_fatigue": {
+     "hits": 40,
+     "total": 500,
+     "rate": 0.08,
+     "low": 0.0593,
+     "high": 0.1071
+    },
+    "business_traveller": {
+     "hits": 48,
+     "total": 500,
+     "rate": 0.096,
+     "low": 0.0732,
+     "high": 0.125
+    }
+   },
+   "minutes_to_detect": 8.9,
+   "caught_before_success": {
+    "hits": 542,
+    "total": 852,
+    "rate": 0.6362,
+    "low": 0.6033,
+    "high": 0.6678
+   }
+  },
+  "password_guessing": {
+   "missed": {
+    "hits": 454,
+    "total": 1500,
+    "rate": 0.3027,
+    "low": 0.2799,
+    "high": 0.3264
+   },
+   "false_alarms": {
+    "hits": 48,
+    "total": 1500,
+    "rate": 0.032,
+    "low": 0.0242,
+    "high": 0.0422
+   },
+   "scenarios": {
+    "password_spray": {
+     "hits": 39,
+     "total": 500,
+     "rate": 0.078,
+     "low": 0.0576,
+     "high": 0.1049
+    },
+    "office_rush": {
+     "hits": 0,
+     "total": 500,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.0076
+    },
+    "password_guessing": {
+     "hits": 375,
+     "total": 500,
+     "rate": 0.75,
+     "low": 0.7102,
+     "high": 0.786
+    },
+    "forgotten_password": {
+     "hits": 0,
+     "total": 500,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.0076
+    },
+    "mfa_fatigue": {
+     "hits": 40,
+     "total": 500,
+     "rate": 0.08,
+     "low": 0.0593,
+     "high": 0.1071
+    },
+    "business_traveller": {
+     "hits": 48,
+     "total": 500,
+     "rate": 0.096,
+     "low": 0.0732,
+     "high": 0.125
+    }
+   },
+   "minutes_to_detect": 8.4,
+   "caught_before_success": {
+    "hits": 501,
+    "total": 852,
+    "rate": 0.588,
+    "low": 0.5547,
+    "high": 0.6206
+   }
+  },
+  "mfa_fatigue": {
+   "missed": {
+    "hits": 373,
+    "total": 1500,
+    "rate": 0.2487,
+    "low": 0.2275,
+    "high": 0.2712
+   },
+   "false_alarms": {
+    "hits": 60,
+    "total": 1500,
+    "rate": 0.04,
+    "low": 0.0312,
+    "high": 0.0511
+   },
+   "scenarios": {
+    "password_spray": {
+     "hits": 39,
+     "total": 500,
+     "rate": 0.078,
+     "low": 0.0576,
+     "high": 0.1049
+    },
+    "office_rush": {
+     "hits": 0,
+     "total": 500,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.0076
+    },
+    "password_guessing": {
+     "hits": 51,
+     "total": 500,
+     "rate": 0.102,
+     "low": 0.0784,
+     "high": 0.1316
+    },
+    "forgotten_password": {
+     "hits": 23,
+     "total": 500,
+     "rate": 0.046,
+     "low": 0.0308,
+     "high": 0.0681
+    },
+    "mfa_fatigue": {
+     "hits": 283,
+     "total": 500,
+     "rate": 0.566,
+     "low": 0.5222,
+     "high": 0.6088
+    },
+    "business_traveller": {
+     "hits": 37,
+     "total": 500,
+     "rate": 0.074,
+     "low": 0.0542,
+     "high": 0.1003
+    }
+   },
+   "minutes_to_detect": 6.3,
+   "caught_before_success": {
+    "hits": 609,
+    "total": 852,
+    "rate": 0.7148,
+    "low": 0.6836,
+    "high": 0.7441
+   }
+  },
+  "new_device": {
+   "missed": {
+    "hits": 441,
+    "total": 1500,
+    "rate": 0.294,
+    "low": 0.2715,
+    "high": 0.3176
+   },
+   "false_alarms": {
+    "hits": 17,
+    "total": 1500,
+    "rate": 0.0113,
+    "low": 0.0071,
+    "high": 0.0181
+   },
+   "scenarios": {
+    "password_spray": {
+     "hits": 134,
+     "total": 500,
+     "rate": 0.268,
+     "low": 0.2311,
+     "high": 0.3085
+    },
+    "office_rush": {
+     "hits": 0,
+     "total": 500,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.0076
+    },
+    "password_guessing": {
+     "hits": 150,
+     "total": 500,
+     "rate": 0.3,
+     "low": 0.2615,
+     "high": 0.3416
+    },
+    "forgotten_password": {
+     "hits": 2,
+     "total": 500,
+     "rate": 0.004,
+     "low": 0.0011,
+     "high": 0.0145
+    },
+    "mfa_fatigue": {
+     "hits": 157,
+     "total": 500,
+     "rate": 0.314,
+     "low": 0.2749,
+     "high": 0.356
+    },
+    "business_traveller": {
+     "hits": 15,
+     "total": 500,
+     "rate": 0.03,
+     "low": 0.0183,
+     "high": 0.0489
+    }
+   },
+   "minutes_to_detect": 10.6,
+   "caught_before_success": {
+    "hits": 589,
+    "total": 852,
+    "rate": 0.6913,
+    "low": 0.6595,
+    "high": 0.7214
+   }
+  },
+  "new_ip": {
+   "missed": {
+    "hits": 441,
+    "total": 1500,
+    "rate": 0.294,
+    "low": 0.2715,
+    "high": 0.3176
+   },
+   "false_alarms": {
+    "hits": 17,
+    "total": 1500,
+    "rate": 0.0113,
+    "low": 0.0071,
+    "high": 0.0181
+   },
+   "scenarios": {
+    "password_spray": {
+     "hits": 134,
+     "total": 500,
+     "rate": 0.268,
+     "low": 0.2311,
+     "high": 0.3085
+    },
+    "office_rush": {
+     "hits": 0,
+     "total": 500,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.0076
+    },
+    "password_guessing": {
+     "hits": 150,
+     "total": 500,
+     "rate": 0.3,
+     "low": 0.2615,
+     "high": 0.3416
+    },
+    "forgotten_password": {
+     "hits": 2,
+     "total": 500,
+     "rate": 0.004,
+     "low": 0.0011,
+     "high": 0.0145
+    },
+    "mfa_fatigue": {
+     "hits": 157,
+     "total": 500,
+     "rate": 0.314,
+     "low": 0.2749,
+     "high": 0.356
+    },
+    "business_traveller": {
+     "hits": 15,
+     "total": 500,
+     "rate": 0.03,
+     "low": 0.0183,
+     "high": 0.0489
+    }
+   },
+   "minutes_to_detect": 10.6,
+   "caught_before_success": {
+    "hits": 589,
+    "total": 852,
+    "rate": 0.6913,
+    "low": 0.6595,
+    "high": 0.7214
+   }
+  },
+  "new_country": {
+   "missed": {
+    "hits": 200,
+    "total": 1500,
+    "rate": 0.1333,
+    "low": 0.1171,
+    "high": 0.1515
+   },
+   "false_alarms": {
+    "hits": 38,
+    "total": 1500,
+    "rate": 0.0253,
+    "low": 0.0185,
+    "high": 0.0346
+   },
+   "scenarios": {
+    "password_spray": {
+     "hits": 48,
+     "total": 500,
+     "rate": 0.096,
+     "low": 0.0732,
+     "high": 0.125
+    },
+    "office_rush": {
+     "hits": 0,
+     "total": 500,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.0076
+    },
+    "password_guessing": {
+     "hits": 73,
+     "total": 500,
+     "rate": 0.146,
+     "low": 0.1177,
+     "high": 0.1796
+    },
+    "forgotten_password": {
+     "hits": 23,
+     "total": 500,
+     "rate": 0.046,
+     "low": 0.0308,
+     "high": 0.0681
+    },
+    "mfa_fatigue": {
+     "hits": 79,
+     "total": 500,
+     "rate": 0.158,
+     "low": 0.1287,
+     "high": 0.1926
+    },
+    "business_traveller": {
+     "hits": 15,
+     "total": 500,
+     "rate": 0.03,
+     "low": 0.0183,
+     "high": 0.0489
+    }
+   },
+   "minutes_to_detect": 10.7,
+   "caught_before_success": {
+    "hits": 728,
+    "total": 852,
+    "rate": 0.8545,
+    "low": 0.8292,
+    "high": 0.8765
+   }
+  },
+  "impossible_travel": {
+   "missed": {
+    "hits": 200,
+    "total": 1500,
+    "rate": 0.1333,
+    "low": 0.1171,
+    "high": 0.1515
+   },
+   "false_alarms": {
+    "hits": 38,
+    "total": 1500,
+    "rate": 0.0253,
+    "low": 0.0185,
+    "high": 0.0346
+   },
+   "scenarios": {
+    "password_spray": {
+     "hits": 48,
+     "total": 500,
+     "rate": 0.096,
+     "low": 0.0732,
+     "high": 0.125
+    },
+    "office_rush": {
+     "hits": 0,
+     "total": 500,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.0076
+    },
+    "password_guessing": {
+     "hits": 73,
+     "total": 500,
+     "rate": 0.146,
+     "low": 0.1177,
+     "high": 0.1796
+    },
+    "forgotten_password": {
+     "hits": 23,
+     "total": 500,
+     "rate": 0.046,
+     "low": 0.0308,
+     "high": 0.0681
+    },
+    "mfa_fatigue": {
+     "hits": 79,
+     "total": 500,
+     "rate": 0.158,
+     "low": 0.1287,
+     "high": 0.1926
+    },
+    "business_traveller": {
+     "hits": 15,
+     "total": 500,
+     "rate": 0.03,
+     "low": 0.0183,
+     "high": 0.0489
+    }
+   },
+   "minutes_to_detect": 10.7,
+   "caught_before_success": {
+    "hits": 728,
+    "total": 852,
+    "rate": 0.8545,
+    "low": 0.8292,
+    "high": 0.8765
+   }
+  },
+  "trusted_device": {
+   "missed": {
+    "hits": 130,
+    "total": 1500,
+    "rate": 0.0867,
+    "low": 0.0735,
+    "high": 0.102
+   },
+   "false_alarms": {
+    "hits": 161,
+    "total": 1500,
+    "rate": 0.1073,
+    "low": 0.0927,
+    "high": 0.124
+   },
+   "scenarios": {
+    "password_spray": {
+     "hits": 39,
+     "total": 500,
+     "rate": 0.078,
+     "low": 0.0576,
+     "high": 0.1049
+    },
+    "office_rush": {
+     "hits": 9,
+     "total": 500,
+     "rate": 0.018,
+     "low": 0.0095,
+     "high": 0.0339
+    },
+    "password_guessing": {
+     "hits": 51,
+     "total": 500,
+     "rate": 0.102,
+     "low": 0.0784,
+     "high": 0.1316
+    },
+    "forgotten_password": {
+     "hits": 23,
+     "total": 500,
+     "rate": 0.046,
+     "low": 0.0308,
+     "high": 0.0681
+    },
+    "mfa_fatigue": {
+     "hits": 40,
+     "total": 500,
+     "rate": 0.08,
+     "low": 0.0593,
+     "high": 0.1071
+    },
+    "business_traveller": {
+     "hits": 129,
+     "total": 500,
+     "rate": 0.258,
+     "low": 0.2216,
+     "high": 0.2981
+    }
+   },
+   "minutes_to_detect": 7.9,
+   "caught_before_success": {
+    "hits": 758,
+    "total": 852,
+    "rate": 0.8897,
+    "low": 0.8669,
+    "high": 0.909
+   }
+  }
+ },
+ "limits": {
+  "password_spray": [
+   {
+    "level": 1,
+    "hits": 23,
+    "total": 100,
+    "rate": 0.23,
+    "low": 0.1584,
+    "high": 0.3215
+   },
+   {
+    "level": 2,
+    "hits": 27,
+    "total": 100,
+    "rate": 0.27,
+    "low": 0.1927,
+    "high": 0.3643
+   },
+   {
+    "level": 3,
+    "hits": 100,
+    "total": 100,
+    "rate": 1.0,
+    "low": 0.963,
+    "high": 1.0
+   },
+   {
+    "level": 4,
+    "hits": 100,
+    "total": 100,
+    "rate": 1.0,
+    "low": 0.963,
+    "high": 1.0
+   },
+   {
+    "level": 5,
+    "hits": 100,
+    "total": 100,
+    "rate": 1.0,
+    "low": 0.963,
+    "high": 1.0
+   },
+   {
+    "level": 6,
+    "hits": 100,
+    "total": 100,
+    "rate": 1.0,
+    "low": 0.963,
+    "high": 1.0
+   },
+   {
+    "level": 8,
+    "hits": 100,
+    "total": 100,
+    "rate": 1.0,
+    "low": 0.963,
+    "high": 1.0
+   },
+   {
+    "level": 10,
+    "hits": 100,
+    "total": 100,
+    "rate": 1.0,
+    "low": 0.963,
+    "high": 1.0
+   }
+  ],
+  "password_guessing": [
+   {
+    "level": 2,
+    "hits": 24,
+    "total": 100,
+    "rate": 0.24,
+    "low": 0.1669,
+    "high": 0.3323
+   },
+   {
+    "level": 4,
+    "hits": 27,
+    "total": 100,
+    "rate": 0.27,
+    "low": 0.1927,
+    "high": 0.3643
+   },
+   {
+    "level": 6,
+    "hits": 28,
+    "total": 100,
+    "rate": 0.28,
+    "low": 0.2014,
+    "high": 0.3749
+   },
+   {
+    "level": 8,
+    "hits": 32,
+    "total": 100,
+    "rate": 0.32,
+    "low": 0.2367,
+    "high": 0.4166
+   },
+   {
+    "level": 10,
+    "hits": 99,
+    "total": 100,
+    "rate": 0.99,
+    "low": 0.9455,
+    "high": 0.9982
+   },
+   {
+    "level": 12,
+    "hits": 99,
+    "total": 100,
+    "rate": 0.99,
+    "low": 0.9455,
+    "high": 0.9982
+   },
+   {
+    "level": 16,
+    "hits": 100,
+    "total": 100,
+    "rate": 1.0,
+    "low": 0.963,
+    "high": 1.0
+   },
+   {
+    "level": 20,
+    "hits": 100,
+    "total": 100,
+    "rate": 1.0,
+    "low": 0.963,
+    "high": 1.0
+   }
+  ],
+  "mfa_fatigue": [
+   {
+    "level": 1,
+    "hits": 41,
+    "total": 100,
+    "rate": 0.41,
+    "low": 0.3187,
+    "high": 0.508
+   },
+   {
+    "level": 2,
+    "hits": 42,
+    "total": 100,
+    "rate": 0.42,
+    "low": 0.328,
+    "high": 0.5179
+   },
+   {
+    "level": 3,
+    "hits": 41,
+    "total": 100,
+    "rate": 0.41,
+    "low": 0.3187,
+    "high": 0.508
+   },
+   {
+    "level": 4,
+    "hits": 100,
+    "total": 100,
+    "rate": 1.0,
+    "low": 0.963,
+    "high": 1.0
+   },
+   {
+    "level": 5,
+    "hits": 100,
+    "total": 100,
+    "rate": 1.0,
+    "low": 0.963,
+    "high": 1.0
+   },
+   {
+    "level": 6,
+    "hits": 100,
+    "total": 100,
+    "rate": 1.0,
+    "low": 0.963,
+    "high": 1.0
+   },
+   {
+    "level": 8,
+    "hits": 100,
+    "total": 100,
+    "rate": 1.0,
+    "low": 0.963,
+    "high": 1.0
+   }
+  ]
+ }
+}

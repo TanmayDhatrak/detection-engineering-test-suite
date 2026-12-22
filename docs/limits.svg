@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title>Share of attacks caught as each attack gets louder</title>
+<rect width="760" height="300" rx="8" fill="#ffffff"/>
+<text x="24.0" y="32.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">Where the rule goes blind</text>
+<text x="24.0" y="54.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Share of attacks caught as each attack gets louder</text>
+<text x="58.0" y="88.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Password spray</text>
+<line x1="58.0" y1="236.0" x2="250.0" y2="236.0" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="50.0" y="240.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">0%</text>
+<line x1="58.0" y1="172.0" x2="250.0" y2="172.0" stroke="#e7e7e7" stroke-width="1.0"/>
+<text x="50.0" y="176.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">50%</text>
+<line x1="58.0" y1="108.0" x2="250.0" y2="108.0" stroke="#e7e7e7" stroke-width="1.0"/>
+<text x="50.0" y="112.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">100%</text>
+<path d="M77.2,206.6 L96.4,201.4 L115.6,108.0 L134.8,108.0 L154.0,108.0 L173.2,108.0 L211.6,108.0 L250.0,108.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="77.2" cy="206.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="77.2" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">1</text>
+<circle cx="96.4" cy="201.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="96.4" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">2</text>
+<circle cx="115.6" cy="108.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="115.6" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">3</text>
+<circle cx="134.8" cy="108.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="134.8" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">4</text>
+<circle cx="154.0" cy="108.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="154.0" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">5</text>
+<circle cx="173.2" cy="108.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="173.2" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">6</text>
+<circle cx="211.6" cy="108.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="211.6" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">8</text>
+<circle cx="250.0" cy="108.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="250.0" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">10</text>
+<text x="154.0" y="276.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">accounts targeted from one address</text>
+<text x="298.0" y="88.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Password guessing</text>
+<line x1="298.0" y1="236.0" x2="490.0" y2="236.0" stroke="#c2c2c2" stroke-width="1.0"/>
+<line x1="298.0" y1="172.0" x2="490.0" y2="172.0" stroke="#e7e7e7" stroke-width="1.0"/>
+<line x1="298.0" y1="108.0" x2="490.0" y2="108.0" stroke="#e7e7e7" stroke-width="1.0"/>
+<path d="M317.2,205.3 L336.4,201.4 L355.6,200.2 L374.8,195.0 L394.0,109.3 L413.2,109.3 L451.6,108.0 L490.0,108.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="317.2" cy="205.3" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="317.2" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">2</text>
+<circle cx="336.4" cy="201.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="336.4" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">4</text>
+<circle cx="355.6" cy="200.2" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="355.6" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">6</text>
+<circle cx="374.8" cy="195.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="374.8" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">8</text>
+<circle cx="394.0" cy="109.3" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="394.0" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">10</text>
+<circle cx="413.2" cy="109.3" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="413.2" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">12</text>
+<circle cx="451.6" cy="108.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="451.6" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">16</text>
+<circle cx="490.0" cy="108.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="490.0" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">20</text>
+<text x="394.0" y="276.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">guesses at one account</text>
+<text x="538.0" y="88.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">MFA fatigue</text>
+<line x1="538.0" y1="236.0" x2="730.0" y2="236.0" stroke="#c2c2c2" stroke-width="1.0"/>
+<line x1="538.0" y1="172.0" x2="730.0" y2="172.0" stroke="#e7e7e7" stroke-width="1.0"/>
+<line x1="538.0" y1="108.0" x2="730.0" y2="108.0" stroke="#e7e7e7" stroke-width="1.0"/>
+<path d="M562.0,183.5 L586.0,182.2 L610.0,183.5 L634.0,108.0 L658.0,108.0 L682.0,108.0 L730.0,108.0" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="562.0" cy="183.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="562.0" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">1</text>
+<circle cx="586.0" cy="182.2" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="586.0" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">2</text>
+<circle cx="610.0" cy="183.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="610.0" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">3</text>
+<circle cx="634.0" cy="108.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="634.0" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">4</text>
+<circle cx="658.0" cy="108.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="658.0" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">5</text>
+<circle cx="682.0" cy="108.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="682.0" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">6</text>
+<circle cx="730.0" cy="108.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="730.0" y="254.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">8</text>
+<text x="634.0" y="276.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">MFA prompts sent</text>
+</svg>

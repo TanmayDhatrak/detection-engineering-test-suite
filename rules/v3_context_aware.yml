@@ -1,0 +1,60 @@
+id: signin-v3
+title: Credential attack from an unfamiliar context
+description: >
+  Scores attack behaviour together with context. Failures alone are not enough: they must come
+  from somewhere this account does not normally sign in. Numbers marked "tuned" are chosen by
+  `detlab tune`, and a test fails if they drift from what the tuner selects.
+severity: high
+alert_at: 4  # tuned
+suppress_minutes: 60
+windows:
+  ip_minutes: 60
+  user_minutes: 360
+  mfa_minutes: 60
+  trust_after_hours: 24
+signals:
+  - id: password_spray
+    weight: 2  # tuned
+    mitre: T1110.003
+    when:
+      ip_failed_users: {gte: 3}  # tuned
+      ip_failure_ratio: {gte: 0.5}  # tuned
+    why: One address failing against many accounts. An office also shares one address, but most
+      of its sign-ins succeed, so the failure ratio separates the two.
+  - id: password_guessing
+    weight: 2  # tuned
+    mitre: T1110.001
+    when:
+      user_failures: {gte: 10}  # tuned
+    why: Repeated wrong passwords on one account, over six hours to catch slow guessing.
+  - id: mfa_fatigue
+    weight: 2  # tuned
+    mitre: T1621
+    when:
+      mfa_denials: {gte: 4}  # tuned
+    why: Repeated MFA prompts the user did not approve. The attacker already has the password.
+  - id: new_device
+    weight: 1
+    when: {new_device: {eq: 1}}
+    why: This account has never used this device.
+  - id: new_ip
+    weight: 1
+    when: {new_ip: {eq: 1}}
+    why: This account has never signed in from this address.
+  - id: new_country
+    weight: 1
+    mitre: T1078.004
+    when: {new_country: {eq: 1}}
+    why: This account has never signed in from this country.
+  - id: impossible_travel
+    weight: 1
+    mitre: T1078.004
+    when:
+      travel_kmh: {gte: 900}
+      password_accepted: {eq: 1}
+    why: Faster than an airliner since the last successful sign-in. Only counts once the password
+      was right, because stray wrong guesses arrive from all over the world every day.
+  - id: trusted_device
+    weight: -3
+    when: {known_device: {eq: 1}}
+    why: The account's own registered device. Strong evidence of an honest mistake.

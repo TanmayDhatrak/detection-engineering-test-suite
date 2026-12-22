@@ -1,0 +1,23 @@
+id: signin-v2
+title: Any suspicious sign-in pattern
+description: >
+  The usual reaction to v1 missing attacks: lower the numbers and alert on any one signal.
+severity: medium
+alert_at: 1
+signals:
+  - id: password_guessing
+    weight: 1
+    mitre: T1110.001
+    when: {user_failures: {gte: 3}}
+  - id: password_spray
+    weight: 1
+    mitre: T1110.003
+    when: {ip_failed_users: {gte: 3}}
+  - id: mfa_fatigue
+    weight: 1
+    mitre: T1621
+    when: {mfa_denials: {gte: 2}}
+  - id: impossible_travel
+    weight: 1
+    mitre: T1078.004
+    when: {travel_kmh: {gte: 900}}
